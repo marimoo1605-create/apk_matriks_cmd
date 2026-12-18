@@ -1,7 +1,7 @@
 [app]
 title = Analisis Matriks Arif
 package.name = analisismatriksarif
-package.domain = org.matriksarif
+package.domain = org.analisismatriksarif
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 1.0
